@@ -2357,6 +2357,15 @@
       "start_at": "2027-05-15T16:00:00-07:00",
       "end_at": "2027-05-15T19:00:00-07:00",
       "image_url": "https://hiloliquor.com/wp-content/uploads/2026/05/Ikasu-Brewing.png"
+    },
+    {
+      "event_id": "ad450215812d995c",
+      "location": "Long Beach",
+      "title": "Free Tasting: Planet Wines",
+      "description": "Join us for a free tasting of some lovely wines from Planet Wines LA!",
+      "start_at": "2027-05-29T16:00:00-07:00",
+      "end_at": "2027-05-29T19:00:00-07:00",
+      "image_url": "https://hiloliquor.com/wp-content/uploads/2025/02/Screenshot-2025-02-22-at-12.42.59%E2%80%AFPM.png"
     }
   ],
   "location": "Long Beach",
