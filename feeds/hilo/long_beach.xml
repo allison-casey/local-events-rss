@@ -5,7 +5,7 @@
     <link>https://hiloliquor.com/locations/#Long%20Beach</link>
     <description>Upcoming tastings, pop-ups, and events at Hi-Lo Liquor Market (Long Beach).</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:28:02 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:04:33 -0800</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Free Tasting: Ogopogo Brewing</title>
@@ -28,6 +28,28 @@
       <guid isPermaLink="false">645e6bed4734d3c1</guid>
       <category>Long Beach</category>
       <enclosure url="https://hiloliquor.com/wp-content/uploads/2025/12/Beige-Minimalist-Aesthetic-Holiday-Sale-Instagram-Post.png.png" type="image/png" />
+    </item>
+    <item>
+      <title>Free Tasting: Slowdays Gin</title>
+      <link>https://hiloliquor.com/locations/#Long%20Beach</link>
+      <description>&lt;p&gt;&lt;strong&gt;When:&lt;/strong&gt; Dec 4 4:00 PM - 7:00 PM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Where:&lt;/strong&gt; Long Beach&lt;/p&gt;
+&lt;p&gt;Join us for a complimentary tasting with Slowdays Gin! Local goodness!&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 -0800</pubDate>
+      <guid isPermaLink="false">9bd537bb61cd472c</guid>
+      <category>Long Beach</category>
+      <enclosure url="https://hiloliquor.com/wp-content/uploads/2024/07/Screenshot-2024-07-15-at-3.15.53%E2%80%AFPM.png" type="image/png" />
+    </item>
+    <item>
+      <title>Free Tasting: St. George Spirits</title>
+      <link>https://hiloliquor.com/locations/#Long%20Beach</link>
+      <description>&lt;p&gt;&lt;strong&gt;When:&lt;/strong&gt; Dec 4 4:00 PM - 7:00 PM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Where:&lt;/strong&gt; Long Beach&lt;/p&gt;
+&lt;p&gt;Join us for a complimentary tasting with St. George craft spirits!&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 -0800</pubDate>
+      <guid isPermaLink="false">1495e702c0c57ef9</guid>
+      <category>Long Beach</category>
+      <enclosure url="https://hiloliquor.com/wp-content/uploads/2025/10/IMG_9779.jpg" type="image/jpeg" />
     </item>
     <item>
       <title>Free Tasting: Bardstown Whiskey</title>

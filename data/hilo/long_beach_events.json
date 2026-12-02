@@ -1936,6 +1936,24 @@
       "image_url": "https://hiloliquor.com/wp-content/uploads/2025/11/IMG_0064-1.jpg"
     },
     {
+      "event_id": "9bd537bb61cd472c",
+      "location": "Long Beach",
+      "title": "Free Tasting: Slowdays Gin",
+      "description": "Join us for a complimentary tasting with Slowdays Gin! Local goodness!",
+      "start_at": "2026-12-04T16:00:00-08:00",
+      "end_at": "2026-12-04T19:00:00-08:00",
+      "image_url": "https://hiloliquor.com/wp-content/uploads/2024/07/Screenshot-2024-07-15-at-3.15.53%E2%80%AFPM.png"
+    },
+    {
+      "event_id": "1495e702c0c57ef9",
+      "location": "Long Beach",
+      "title": "Free Tasting: St. George Spirits",
+      "description": "Join us for a complimentary tasting with St. George craft spirits!",
+      "start_at": "2026-12-04T16:00:00-08:00",
+      "end_at": "2026-12-04T19:00:00-08:00",
+      "image_url": "https://hiloliquor.com/wp-content/uploads/2025/10/IMG_9779.jpg"
+    },
+    {
       "event_id": "645e6bed4734d3c1",
       "location": "Long Beach",
       "title": "Holiday Sip & Shop",
