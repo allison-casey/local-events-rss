@@ -5,7 +5,40 @@
     <link>feeds/all.xml</link>
     <description>Combined events from all local feed sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:04:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:43:49 +0000</lastBuildDate>
+    <item>
+      <title>Free Tasting: Dreyfus Ashby Wines</title>
+      <link>https://hiloliquor.com/locations/#Long%20Beach</link>
+      <description>&lt;p&gt;&lt;strong&gt;When:&lt;/strong&gt; Dec 10 3:30 PM - 6:30 PM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Where:&lt;/strong&gt; Long Beach&lt;/p&gt;
+&lt;p&gt;Come taste your way through France with 3 wines from Campuget: 1753 Rose, Viognier &amp;amp; Syrah.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 15:30:00 -0800</pubDate>
+      <guid isPermaLink="false">d5491852225c1793</guid>
+      <category>Long Beach</category>
+      <enclosure url="https://hiloliquor.com/wp-content/uploads/2025/12/Screenshot-2025-12-09-at-10.45.00-AM.png" type="image/png" />
+    </item>
+    <item>
+      <title>Sip &amp; Shop</title>
+      <link>https://hiloliquor.com/locations/#Costa%20Mesa</link>
+      <description>&lt;p&gt;&lt;strong&gt;When:&lt;/strong&gt; Dec 10 12:00 PM - 5:00 PM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Where:&lt;/strong&gt; Costa Mesa&lt;/p&gt;
+&lt;p&gt;Join us this Saturday at all three Hi-Lo locations! Shop small and get festive with us. Complimentary gift wrapping &amp;amp; libations!&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">6ec69b034eab5661</guid>
+      <category>Costa Mesa</category>
+      <enclosure url="https://hiloliquor.com/wp-content/uploads/2022/12/Hi-Lo-Dec-2022-Sip-n-Shop.png" type="image/png" />
+    </item>
+    <item>
+      <title>Hi-Lo Sip n' Shop</title>
+      <link>https://hiloliquor.com/locations/#Costa%20Mesa</link>
+      <description>&lt;p&gt;&lt;strong&gt;When:&lt;/strong&gt; Dec 9 4:00 PM - 8:00 PM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Where:&lt;/strong&gt; Costa Mesa&lt;/p&gt;
+&lt;p&gt;Save the date!!!! December 9th all 3 shops will be hosting a Sip n’ Shop! We’ll have tons of brands sampling out their products for you to try! Come shop presents for your friends and family, sip on tasty bevs, and eat some delicious food!&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 -0800</pubDate>
+      <guid isPermaLink="false">2afdb0e20cb06f71</guid>
+      <category>Costa Mesa</category>
+      <enclosure url="https://hiloliquor.com/wp-content/uploads/2023/12/%C2%A9Project-M-Plus_Hi-Lo_Liquor_3-scaled.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Free Tasting: Ogopogo Brewing</title>
       <link>https://hiloliquor.com/locations/#Long%20Beach</link>
